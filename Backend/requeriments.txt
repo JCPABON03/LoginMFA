@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]          # Servidor ASGI para FastAPI
+sqlalchemy                 # Para interactuar con la base de datos (ORM)
+python-jose[cryptography]  # Para JSON Web Tokens (JWT)
+passlib[bcrypt]            # Para hashing seguro de contraseñas
+pyotp                      # Para la generación y verificación de TOTP (MFA)
+pydantic[email]            # Incluye email-validator para usar EmailStr en los esquemas
+qrcode                     # Para generar los códigos QR del MFA
+pillow                     # Requerido por qrcode para procesar y guardar imágenes
+psycopg2-binary            # Driver/Conector para bases de datos PostgreSQL
+python-multipart           # Para manejar formularios o archivos si es necesario
+python-dotenv              # Para cargar las variables de entorno desde el archivo .env
+bcrypt

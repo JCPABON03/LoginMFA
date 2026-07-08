@@ -1,0 +1,146 @@
+/* ===== Global Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ===== Background Gradient (Login/Register Pages) ===== */
+.ui-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+}
+
+/* ===== Card ===== */
+.ui-card {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 420px;
+    animation: fadeIn 0.4s ease-out;
+    position: relative;
+}
+
+/* Small top-round image like your reference */
+.ui-card-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    margin: 0 auto 20px;
+    box-shadow: 0 6px 18px rgba(255,99,72,0.3);
+}
+
+/* ===== Titles ===== */
+.ui-title {
+    text-align: center;
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.ui-subtitle {
+    text-align: center;
+    font-size: 16px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* ===== Inputs ===== */
+.ui-input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #d8d8d8;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+    margin-bottom: 18px;
+}
+
+.ui-input:hover {
+    background-color: #fff;
+}
+
+.ui-input:focus {
+    border-color: #ff7a5c;
+    box-shadow: 0 0 8px rgba(255,122,92,0.4);
+    outline: none;
+}
+
+/* ===== Buttons ===== */
+.ui-button {
+    width: 100%;
+    padding: 12px 0;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+.ui-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(255,99,72,0.35);
+}
+
+.ui-button:active {
+    transform: scale(0.97);
+}
+
+/* Secondary Button */
+.ui-button.secondary {
+    background: #bfbfbf;
+}
+
+.ui-button.secondary:hover {
+    background: #a7a7a7;
+    box-shadow: none;
+}
+
+/* ===== Extra UI ===== */
+.ui-link {
+    color: #ff5f6d;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.ui-link:hover {
+    color: #e24b52;
+    text-decoration: underline;
+}
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+.ui-error-box {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 0.8rem;
+    border-radius: 10px;
+    border: 1px solid #fca5a5;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1rem;
+}

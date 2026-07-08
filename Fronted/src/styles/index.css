@@ -1,0 +1,167 @@
+/* ======== Dashboard Layout ======== */
+.dashboard-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ======== Header ======== */
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255,255,255,0.25);
+    backdrop-filter: blur(12px);
+    padding: 15px 25px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.dashboard-logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+/* ======== Logout Button ======== */
+.logout-btn {
+    padding: 10px 18px;
+    background: #ef4444;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.logout-btn:hover {
+    background: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* ======== Main Section ======== */
+.dashboard-main {
+    flex: 1;
+}
+
+/* ======== Welcome Card ======== */
+.welcome-card {
+    background: rgba(255,255,255,0.3);
+    backdrop-filter: blur(12px);
+    padding: 30px;
+    border-radius: 20px;
+    max-width: 700px;
+    margin: 0 auto 25px auto;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.welcome-title {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.welcome-text {
+    color: #334155;
+    margin-bottom: 25px;
+}
+
+/* ======== User ID Box ======== */
+.user-box {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+}
+
+.user-label {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.user-id {
+    font-family: monospace;
+    font-weight: 700;
+    margin-top: 5px;
+    color: #111827;
+    word-break: break-all;
+}
+
+/* ======== Grid Cards ======== */
+.grid-cards {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.info-card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.15);
+    transition: 0.25s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 22px rgba(0,0,0,0.20);
+}
+
+.info-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.info-card p {
+    font-size: 14px;
+    color: #475569;
+}
+.otp-container {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.otp-box {
+    width: 48px;
+    height: 55px;
+    border-radius: 10px;
+    border: 2px solid #d1d5db;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.otp-box:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
+.user-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: #f9fafb;
+    border-radius: 16px;
+    text-align: center;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+.user-email {
+    margin-top: 12px;
+    color: #4b5563;
+    font-size: 0.95rem;
+    font-weight: 500;
+}

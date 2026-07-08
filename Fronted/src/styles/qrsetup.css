@@ -1,0 +1,147 @@
+/* === ESTRUCTURA GENERAL === */
+.qr-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* === CARD === */
+.qr-card {
+    background: #ffffff;
+    padding: 2.8rem 2.3rem;
+    border-radius: 20px;
+    max-width: 480px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 12px 34px rgba(0, 0, 0, 0.15);
+    animation: slideUp 0.5s ease-out;
+    position: relative;
+}
+
+/* Icono redondeado arriba (opcional pero consistente) */
+.qr-card-icon {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ff8a6d, #ffc371);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: -70px auto 15px;
+    font-size: 42px;
+    color: white;
+    box-shadow: 0px 10px 25px rgba(255, 99, 72, 0.35);
+}
+
+/* === TEXTOS === */
+.qr-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.qr-subtitle {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 1.2rem;
+}
+
+.qr-description {
+    color: #777;
+    margin-bottom: 1.6rem;
+    font-size: 0.95rem;
+}
+
+/* === QR === */
+.qr-center {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.8rem;
+}
+
+.qr-wrapper {
+    padding: 1rem;
+    border-radius: 14px;
+    background: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.18);
+}
+
+.qr-image {
+    border-radius: 10px;
+}
+
+/* Error */
+.qr-error-container {
+    width: 220px;
+    height: 220px;
+    background: #fee2e2;
+    border: 2px solid #f87171;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qr-error-text {
+    color: #b91c1c;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* === URI === */
+.qr-uri-box {
+    margin-bottom: 1.8rem;
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+.qr-uri {
+    background: #f3f4f6;
+    padding: 0.8rem;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    font-family: monospace;
+    overflow-wrap: anywhere;
+    border-left: 4px solid #ff6c5c;
+}
+
+/* === BOTÓN === */
+.qr-btn {
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(135deg, #10b981, #22c55e);
+    color: white;
+    border-radius: 12px;
+    font-weight: 700;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    box-shadow: 0 8px 18px rgba(34,197,94,0.3);
+    transition: 0.25s ease;
+}
+
+.qr-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(34,197,94,0.45);
+}
+
+.qr-btn:active {
+    transform: scale(0.97);
+}
+
+/* === ANIMACIONES === */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(25px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}

@@ -1,0 +1,75 @@
+# =======================================================================
+# 1. ENTORNOS VIRTUALES Y PYTHON (Backend / FastAPI)
+# =======================================================================
+# Carpetas de entorno virtual (¡Nunca se deben subir a GitHub!)
+.venv/
+venv/
+ENV/
+env/
+# Archivos de caché compilados por Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+# Archivos de empaquetado y tests
+.pytest_cache/
+.coverage
+htmlcov/
+pip-wheel-metadata/
+
+# =======================================================================
+# 2. BASES DE DATOS LOCALES
+# =======================================================================
+# Por si usas SQLite para pruebas rápidas en local
+*.db
+*.sqlite3
+# Logs de la base de datos o de la app
+*.log
+
+# =======================================================================
+# 3. DEPENDENCIAS Y COMPILACIÓN DE NODE (Frontend / Vite)
+# =======================================================================
+# Ignora node_modules en cualquier subcarpeta del proyecto (Backend o Fronted)
+**/node_modules/
+
+# Carpetas donde Vite genera el código listo para producción
+dist/
+build/
+out/
+
+# Logs de error de NPM/Yarn
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =======================================================================
+# 4. SEGURIDAD Y CONFIGURACIÓN LOCAL (CRÍTICO)
+# =======================================================================
+# Archivos que contienen contraseñas de bases de datos, llaves secretas, etc.
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Configuración del editor de código (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# =======================================================================
+# 5. ARCHIVOS BASURA DEL SISTEMA OPERATIVO
+# =======================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Ehthumbs.db
+Desktop.ini
